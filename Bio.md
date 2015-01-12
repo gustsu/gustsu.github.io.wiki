@@ -1,6 +1,7 @@
 #Justin Tew
 ## My Bio 
   about me
+  Contact
 ##Education
 
 1. HS
