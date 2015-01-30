@@ -35,7 +35,7 @@
 * Adobe Indesign
 * Git 
 * Google Chrome Developer Tools
-* Microsoft Office (all)
+* Microsoft Office 
 
 
 ## Samples of My Work
