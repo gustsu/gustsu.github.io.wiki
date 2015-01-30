@@ -19,10 +19,30 @@
    Minors: Computer Science Programming, Web Application Development 
    currently 3.2
 
+
+
+## Computer Languages I'm Proficient with
+* Python
+* Java
+* C 
+* SQL
+* HTML
+* CSS
+
+## Some Computer Programs I'm Proficient with
+* Adobe Illustrator 
+* Adobe Photoshop 
+* Adobe Indesign
+* Git 
+* Microsoft Office
+
+
+## Samples of My Work
+
+
 ## Experience
 * Neighborhood Fencing
 * Mt. Spokane Construction
 
 
-## Samples of My Work
 MORE INFO HERE THIS IS A PLACEHOLDER
