@@ -46,4 +46,3 @@
 * Mt. Spokane Construction
 
 
-MORE INFO HERE THIS IS A PLACEHOLDER
