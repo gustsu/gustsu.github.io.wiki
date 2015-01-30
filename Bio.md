@@ -1,6 +1,6 @@
 #Justin Tew
 ## Bio 
-  I was born and currently live in Spokane, WA. I am currently a student at Eastern Washington University. My major is Visual Communication Design and my minors are Computer Science Programming and Web Application Development. I am very passionate about Design and Computer Science. I'm on track to graduate at the end of the 2016 spring quarter. When I'm not attending college, I enjoy playing Video Games, Skateboarding, and hanging out with my friends.  
+  I was born and currently live in Spokane, WA. I am currently a senior at Eastern Washington University. My major is Visual Communication Design and my minors are Computer Science Programming and Web Application Development. I am very passionate about Design and Computer Science. I'm on track to graduate at the end of the 2016 spring quarter. When I'm not attending college, I enjoy playing Video Games, Skateboarding, and hanging out with my friends.  
   
 ### Contact Info here: 
   phone
