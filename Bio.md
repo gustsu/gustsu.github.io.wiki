@@ -1,13 +1,27 @@
 #Justin Tew
-## My Bio 
-  about me
-  Contact
+## Bio 
+  I was born and currently live in Spokane, WA. I am currently a student at Eastern Washington University. My major is Visual Communication Design and my minors are Computer Science Programming and Web Application Development. I'm on track to graduate at the end of the 2016 spring quarter. In my free time I enjoy playing video games, skateboarding, and hanging out with friends.  
+  
+  ### Contact Info here: 
+  phone
+  facebook
+  email
+
 ##Education
 
-1. HS
-2. EWU
+1. Mt. Spokane High School 
+   2007-2011
+   3.3
 
+2. Eastern Washington University
+   2011-2016
+   Major: Visual Communication Design
+   Minors: Computer Science Programming, Web Application Development 
+   currently 3.2
 
 ## Experience
-* Experience 1
-* Experience 2
+* Neighborhood Fencing
+* Mt. Spokane Construction
+
+
+MORE INFO HERE THIS IS A PLACEHOLDER
