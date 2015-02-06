@@ -1,5 +1,5 @@
 ##How do you want you and your work to be perceived?
-I want my work to be very clear and easy to understand. I don't want any confusion. I want my work to be long lasting, usable, and visually appealing. I also want it to follow Dieter Rams 10 principles of good design. 
+I want my work to be very clear and easy to understand. I don't want any confusion. I want my work to be long lasting, usable, and visually appealing. I also want it to follow Dieter Ram's 10 principles of good design. 
 
 
 ##What visual elements will work? What will not work?
